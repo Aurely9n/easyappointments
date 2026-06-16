@@ -53,4 +53,23 @@ class Config
     // const GOOGLE_SYNC_FEATURE = false;
     // const GOOGLE_CLIENT_ID = '';
     // const GOOGLE_CLIENT_SECRET = '';
+
+    // ------------------------------------------------------------------------
+    // EMAIL SETTINGS
+    // ------------------------------------------------------------------------
+
+    const string SMTP_USERAGENT = 'Easy!Appointments';
+    const string SMTP_PROTOCOL  = 'mail'; // 'mail' or 'smtp'
+    const string SMTP_MAILTYPE  = 'html'; // 'html' or 'text'
+    const bool SMTP_DEBUG       = false;
+    const bool SMTP_AUTH        = true; //or FALSE for anonymous relay.
+    const string SMTP_HOST      = '';
+    const string SMTP_USER      = '';
+    const string SMTP_CRYPTO    = 'ssl'; // 'ssl' or 'tls'
+    const string SMTP_PASS      = ''; // 'ssl' or 'tls'
+    const int SMTP_PORT         = 25;
+    const string SMTP_NAME      = '';
+    const string SMTP_ADRESS    = '';
+    const string SMTP_REPLY_TO  = '';
+
 }
